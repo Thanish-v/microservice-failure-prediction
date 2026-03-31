@@ -1,0 +1,41 @@
+============================================================
+ NEXUS — How to Run
+============================================================
+
+STEP 1: Start the backend
+  Double-click START_BACKEND.bat
+  (First run installs everything automatically. Takes ~1 min.)
+  Leave this window open.
+
+STEP 2: Start the frontend
+  Double-click START_FRONTEND.bat (in a new window)
+  Leave this window open.
+
+STEP 3: Open the app
+  Go to http://localhost:5173 in your browser
+
+STEP 4: Use it
+  1. Click "Init Graph"   ← creates the service mesh
+  2. Click "Run"          ← starts the simulation
+  3. Click "Inject Fault" ← triggers a failure cascade
+  4. Watch the graph light up with risk scores
+  5. Use the right panel tabs: GNN Graph / Attention / RL Actions / Causal
+
+============================================================
+ Requirements
+============================================================
+  - Python 3.10+ (python.org)
+  - Node.js 18+  (nodejs.org)
+  - Internet connection for first run (downloads packages)
+
+============================================================
+ Troubleshooting
+============================================================
+  "python not found"     → Install Python from python.org
+                           Check "Add to PATH" during install
+  "npm not found"        → Install Node.js from nodejs.org
+  Graph not showing      → Click "Init Graph" first
+  Backend errors         → Check the START_BACKEND window for messages
+  Port already in use    → Close other Django/Node servers and retry
+
+============================================================
